@@ -148,7 +148,7 @@ class ReconEngine:
             ctx.verify_mode    = ssl.CERT_NONE
             url  = "https://crt.sh/?q=%25." + domain + "&output=json"
             req  = urllib.request.Request(
-                url, headers={"User-Agent": "OATTACK/2.0"}
+                url, headers={"User-Agent": "OATTACK/1.0"}
             )
             resp = urllib.request.urlopen(req, timeout=12, context=ctx)
             data = json.loads(resp.read().decode("utf-8", "ignore"))

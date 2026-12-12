@@ -230,7 +230,7 @@ def main_menu():
 def main():
     p = argparse.ArgumentParser(
         prog="OAttack",
-        description="OATTACK — Pentest Toolkit v2.0 — owlsec.org"
+        description="OATTACK — Pentest Toolkit v1.0 — owlsec.org"
     )
     p.add_argument("-r", "--recon",   help="Recon a domain")
     p.add_argument("-v", "--vuln",    help="Vuln scan a URL/domain")

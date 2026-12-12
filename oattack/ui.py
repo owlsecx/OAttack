@@ -32,7 +32,7 @@ def banner():
   ╚██████╔╝██║  ██║   ██║      ██║   ██║  ██║╚██████╗██║  ██╗
    ╚═════╝ ╚═╝  ╚═╝   ╚═╝      ╚═╝   ╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝
 """, C.CYAN))
-    print(color("        Pentest Toolkit  v2.0", C.MAGENTA))
+    print(color("        Pentest Toolkit  v1.0", C.MAGENTA))
     print(color("   Recon | Vuln Scan | Password Audit | Web Fingerprint", C.WHITE))
     print()
     print(color("  Author  : ", C.DIM + C.WHITE) + color("khaled.s.haddad", C.CYAN) +

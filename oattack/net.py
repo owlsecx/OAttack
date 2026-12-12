@@ -22,7 +22,7 @@ def http_get(url, timeout=6, follow=True):
         ctx.verify_mode    = ssl.CERT_NONE
         req = urllib.request.Request(
             url,
-            headers={"User-Agent": "Mozilla/5.0 (OATTACK/2.0 Security Scanner)"},
+            headers={"User-Agent": "Mozilla/5.0 (OATTACK/1.0 Security Scanner)"},
         )
         handlers = [urllib.request.HTTPSHandler(context=ctx)]
         if not follow:

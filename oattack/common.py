@@ -5,7 +5,7 @@
 #
 #   Author  : khaled.s.haddad
 #   Website : owlsec.org
-#   Version : 2.0
+#   Version : 1.0
 #
 #   For authorized security testing only.
 # ============================================================
